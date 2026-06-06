@@ -1,0 +1,36 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Test results
+TestResults/
+**/TestResults/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Docker / local temp
+.docker/
+README_ajustado.md
+
+# Environment files
+.env
+.env.*

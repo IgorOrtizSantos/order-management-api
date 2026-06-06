@@ -1,0 +1,8 @@
+using FluentValidation;
+
+namespace OrderManagement.Application.Orders.Queries.GetOrderById;
+
+public sealed class GetOrderByIdQueryValidator : AbstractValidator<GetOrderByIdQuery>
+{
+    public GetOrderByIdQueryValidator() => RuleFor(x => x.Id).NotEmpty();
+}
