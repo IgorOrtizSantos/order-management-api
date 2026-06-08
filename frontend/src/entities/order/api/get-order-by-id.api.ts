@@ -1,0 +1,1 @@
+import { httpClient } from '@/shared/api/http-client'; import type { Order } from '../model/order.types'; export async function getOrderById(id:string){const {data}=await httpClient.get<Order>(`/api/orders/${id}`); return data;}

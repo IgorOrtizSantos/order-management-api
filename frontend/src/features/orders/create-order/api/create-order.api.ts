@@ -1,0 +1,1 @@
+import { httpClient } from '@/shared/api/http-client'; import type { Order } from '@/entities/order'; import type { CreateOrderFormData } from '../model/create-order.schema'; export async function createOrder(payload:CreateOrderFormData){const {data}=await httpClient.post<Order>('/api/orders',payload); return data;}

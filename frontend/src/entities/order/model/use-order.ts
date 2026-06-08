@@ -1,0 +1,1 @@
+import { useQuery } from '@tanstack/react-query'; import { QueryKeys } from '@/shared/constants/query-keys'; import { getOrderById } from '../api/get-order-by-id.api'; export function useOrder(id:string){return useQuery({queryKey:QueryKeys.order(id),queryFn:()=>getOrderById(id),enabled:Boolean(id)});}

@@ -1,0 +1,1 @@
+export function Badge({children,variant='default'}:{children:React.ReactNode;variant?:'default'|'destructive'}){return <span className={variant==='destructive'?'rounded bg-red-100 px-2 py-1 text-xs text-red-700':'rounded bg-slate-100 px-2 py-1 text-xs text-slate-700'}>{children}</span>}

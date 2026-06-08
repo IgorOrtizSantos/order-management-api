@@ -1,0 +1,4 @@
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { LoginPage } from '@/pages/login/login-page'; import { OrdersPage } from '@/pages/orders/orders-page'; import { OrderDetailsPage } from '@/pages/order-details/order-details-page'; import { CreateOrderPage } from '@/pages/create-order/create-order-page';
+import { ProtectedRoute } from './protected-route'; import { PublicOnlyRoute } from './public-only-route'; import { AppRoutes } from '@/shared/constants/app-routes';
+export function AppRouter(){return <BrowserRouter><Routes><Route element={<PublicOnlyRoute/>}><Route path={AppRoutes.login} element={<LoginPage/>}/></Route><Route element={<ProtectedRoute/>}><Route path={AppRoutes.orders} element={<OrdersPage/>}/><Route path={AppRoutes.newOrder} element={<CreateOrderPage/>}/><Route path='/orders/:id' element={<OrderDetailsPage/>}/></Route><Route path='*' element={<Navigate to={AppRoutes.orders} replace/>}/></Routes></BrowserRouter>}

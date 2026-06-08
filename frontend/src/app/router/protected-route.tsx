@@ -1,0 +1,1 @@
+import { Navigate, Outlet } from 'react-router-dom'; import { authTokenStorage } from '@/shared/lib/auth-token-storage'; import { AppRoutes } from '@/shared/constants/app-routes'; export function ProtectedRoute(){return authTokenStorage.has()?<Outlet/>:<Navigate to={AppRoutes.login} replace/>}

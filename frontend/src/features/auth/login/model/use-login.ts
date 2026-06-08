@@ -1,0 +1,1 @@
+import { useMutation } from '@tanstack/react-query'; import { login } from '../api/login.api'; import { authTokenStorage } from '@/shared/lib/auth-token-storage'; export function useLogin(){return useMutation({mutationFn:login,onSuccess:(s)=>authTokenStorage.set(s.accessToken)});}

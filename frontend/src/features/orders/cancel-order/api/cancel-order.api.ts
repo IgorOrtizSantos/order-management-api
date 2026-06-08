@@ -1,0 +1,1 @@
+import { httpClient } from '@/shared/api/http-client'; import type { Order } from '@/entities/order'; export async function cancelOrder(id:string){const {data}=await httpClient.patch<Order>(`/api/orders/${id}/cancel`); return data;}
