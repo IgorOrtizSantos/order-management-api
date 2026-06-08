@@ -386,6 +386,8 @@ TotalAmount = Σ (Quantity × UnitPrice)
 
 ## Autenticação
 
+Observação: as chaves e credenciais presentes no projeto são exclusivamente para teste de ambiente local/de desenvolvimento e não devem ser utilizadas em produção.
+
 A autenticação é feita com JWT Bearer Token.
 
 Endpoint:
