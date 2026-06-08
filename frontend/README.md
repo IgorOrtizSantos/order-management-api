@@ -19,7 +19,7 @@ docker compose up --build
 ```
 
 ## Autenticação
-Credenciais de teste: `dev@martech.com / Senha@123`. O token JWT é salvo via `authTokenStorage`, nunca acessado diretamente por componentes. O Axios adiciona `Authorization: Bearer {token}` e trata `401` removendo o token.
+Credenciais de teste: `dev@ortiz.com / Senha@123`. O token JWT é salvo via `authTokenStorage`, nunca acessado diretamente por componentes. O Axios adiciona `Authorization: Bearer {token}` e trata `401` removendo o token.
 
 ## Arquitetura
 Estrutura em camadas: `app`, `pages`, `widgets`, `features`, `entities`, `shared`, seguindo Feature-Sliced Design e separação de responsabilidades.
@@ -49,3 +49,4 @@ npm run test:run
 - [x] Docker configurado
 - [x] Testes implementados para LoginForm, CreateOrderForm, OrdersTable, ProtectedRoute, parser de erro e token storage
 - [x] README completo
+

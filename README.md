@@ -400,7 +400,7 @@ Usuário fixo:
 
 ```json
 {
-  "email": "dev@martech.com",
+  "email": "dev@ortiz.com",
   "password": "Senha@123"
 }
 ```
@@ -509,7 +509,7 @@ Body:
 
 ```json
 {
-  "email": "dev@martech.com",
+  "email": "dev@ortiz.com",
   "password": "Senha@123"
 }
 ```
@@ -1100,3 +1100,4 @@ Os detalhes técnicos ficam na Infrastructure.
 A API atua apenas como camada de entrada HTTP.
 
 Essa separação permite manutenção mais simples, testes mais confiáveis e evolução futura com menor acoplamento.
+

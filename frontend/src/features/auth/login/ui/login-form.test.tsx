@@ -12,8 +12,9 @@ describe('LoginForm', () => {
 
   it('renderiza credenciais de teste e envia login', async () => {
     render(<MemoryRouter><LoginForm /></MemoryRouter>);
-    expect(screen.getByText(/dev@martech.com \/ Senha@123/i)).toBeInTheDocument();
+    expect(screen.getByText(/dev@ortiz.com \/ Senha@123/i)).toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: /entrar/i }));
     expect(mutate).toHaveBeenCalled();
   });
 });
+
