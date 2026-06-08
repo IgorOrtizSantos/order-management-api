@@ -10,7 +10,7 @@ namespace OrderManagement.Api.Controllers;
 [Route("auth")]
 public sealed class AuthController : ControllerBase
 {
-    private const string FixedEmail = "dev@martech.com";
+    private const string FixedEmail = "dev@ortiz.com";
     private const string FixedPassword = "Senha@123";
 
     private readonly IJwtTokenService _jwtTokenService;
@@ -36,3 +36,4 @@ public sealed class AuthController : ControllerBase
         return Ok(new LoginResponse(token, "Bearer", _jwtOptions.ExpirationMinutes));
     }
 }
+
