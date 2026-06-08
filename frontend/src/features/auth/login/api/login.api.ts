@@ -1,0 +1,1 @@
+import { httpClient } from '@/shared/api/http-client'; import type { LoginRequest, LoginResponse } from '@/entities/auth-session'; export async function login(payload:LoginRequest){const {data}=await httpClient.post<LoginResponse>('/auth/login',payload); return data;}

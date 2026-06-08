@@ -1,0 +1,1 @@
+import { useMutation, useQueryClient } from '@tanstack/react-query'; import { QueryKeys } from '@/shared/constants/query-keys'; import { createOrder } from '../api/create-order.api'; export function useCreateOrder(){const qc=useQueryClient(); return useMutation({mutationFn:createOrder,onSuccess:()=>qc.invalidateQueries({queryKey:QueryKeys.orders})});}

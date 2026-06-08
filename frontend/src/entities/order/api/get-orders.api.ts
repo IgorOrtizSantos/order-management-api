@@ -1,0 +1,1 @@
+import { httpClient } from '@/shared/api/http-client'; import type { PagedOrdersResponse } from '../model/order.types'; export async function getOrders(page:number,pageSize:number){const {data}=await httpClient.get<PagedOrdersResponse>('/api/orders',{params:{page,pageSize}}); return data;}

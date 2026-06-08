@@ -1,0 +1,1 @@
+export type OrderStatus='Pending'|'Cancelled'; export type OrderItem={id:string;productName:string;quantity:number;unitPrice:number;total:number}; export type Order={id:string;customerId:string;status:OrderStatus;createdAt:string;totalAmount:number;items:OrderItem[]}; export type PagedOrdersResponse={items:Order[];page:number;pageSize:number;totalItems:number;totalPages:number};

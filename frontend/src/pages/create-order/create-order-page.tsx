@@ -1,0 +1,1 @@
+import { AppLayout } from '@/widgets/app-layout'; import { CreateOrderForm } from '@/widgets/create-order-form'; export function CreateOrderPage(){return <AppLayout><h1 className='mb-6 text-2xl font-bold'>Criar pedido</h1><CreateOrderForm/></AppLayout>}

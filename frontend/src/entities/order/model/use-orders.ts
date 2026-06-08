@@ -1,0 +1,1 @@
+import { useQuery } from '@tanstack/react-query'; import { QueryKeys } from '@/shared/constants/query-keys'; import { getOrders } from '../api/get-orders.api'; export function useOrders(page:number,pageSize=10){return useQuery({queryKey:[...QueryKeys.orders,page,pageSize],queryFn:()=>getOrders(page,pageSize)});}
