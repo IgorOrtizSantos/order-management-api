@@ -1101,3 +1101,15 @@ A API atua apenas como camada de entrada HTTP.
 
 Essa separação permite manutenção mais simples, testes mais confiáveis e evolução futura com menor acoplamento.
 
+
+## 👨‍💻 Autor
+
+**Igor Ortiz dos Santos**  
+🔗 [LinkedIn](https://www.linkedin.com/in/igor-ortiz-b87265200/)
+
+
+## 🚀 Stack Principal
+
+**Backend:** .NET • Clean Architecture • CQRS  
+**Frontend:** React • TypeScript • Tailwind  
+**Automação:** n8n • APIs • Integrações
